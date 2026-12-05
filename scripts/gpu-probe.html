@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><title>gpu-probe</title></head>
+<body><pre id="out">running…</pre>
+<script>
+(async () => {
+  const out = document.getElementById('out');
+  const lines = [];
+  lines.push('ua=' + navigator.userAgent);
+  lines.push('navigator.gpu=' + (typeof navigator.gpu));
+  if (navigator.gpu) {
+    try {
+      const adapter = await navigator.gpu.requestAdapter({ powerPreference: 'high-performance' });
+      lines.push('adapter=' + (adapter ? 'yes' : 'null'));
+      if (adapter) {
+        lines.push('info=' + JSON.stringify(adapter.info && { desc: adapter.info.description, vendor: adapter.info.vendor, arch: adapter.info.architecture }));
+        const device = await adapter.requestDevice();
+        lines.push('device=ok');
+      }
+    } catch (e) { lines.push('error=' + String(e)); }
+  }
+  out.textContent = lines.join('\n');
+  document.title = 'GPU_PROBE_DONE';
+})();
+</script></body></html>

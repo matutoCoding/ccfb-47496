@@ -1,0 +1,20 @@
+{
+  "name": "feed-silo-dem-sim",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "饲料厂配料仓卸料 DEM 仿真与流型分析 (TypeScript + WebGPU)",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "verify": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.74",
+    "puppeteer-core": "^26.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

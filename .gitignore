@@ -16,3 +16,16 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# 验证/调试产物
+shots/
+scripts/verify-result.json
+scripts/compute-extracted.wgsl
+*-out.txt
+open-*.txt
+seed-*.txt
+trace-out.txt
+diag-out.txt
+verify-run.log
+dev-server.log
+dist/

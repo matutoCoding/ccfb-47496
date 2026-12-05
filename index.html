@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <title>饲料配料仓卸料仿真 · DEM + WebGPU</title>
+    <style>
+      /* 首屏启动样式，避免白屏 */
+      html, body { margin: 0; height: 100%; background: #0b0f14; }
+      #boot {
+        position: fixed; inset: 0; display: flex; flex-direction: column;
+        align-items: center; justify-content: center; gap: 14px;
+        color: #9fb4c8; font: 14px/1.6 "Segoe UI", "Microsoft YaHei", sans-serif;
+      }
+      #boot .ring {
+        width: 38px; height: 38px; border-radius: 50%;
+        border: 3px solid #1d2a38; border-top-color: #38bdf8;
+        animation: spin 0.9s linear infinite;
+      }
+      @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div id="boot"><div class="ring"></div><div>正在装载料仓仿真引擎…</div></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
