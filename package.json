@@ -1,0 +1,21 @@
+{
+  "name": "feed-silo-dem-sim",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "饲料厂配料仓 WebGPU 颗粒离散元卸料仿真与流型分析",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5199",
+    "smoke": "node scripts/smoke.mjs",
+    "trend": "node scripts/diag10.mjs",
+    "diag": "node scripts/diag7.mjs"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.54",
+    "puppeteer-core": "^23.10.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}

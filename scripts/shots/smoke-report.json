@@ -1,0 +1,190 @@
+{
+  "tel0": {
+    "fps": 61,
+    "particleCount": 200000,
+    "activeCount": 200000,
+    "simTime": 3.587500000000073,
+    "phase": "filling",
+    "regime": "mass",
+    "mfi": 1,
+    "stagnantFrac": 0.00015897935255658672,
+    "channelRatio": 0.2779928722474215,
+    "dischargeRate": 0,
+    "exited": 0,
+    "dischargedKg": 0,
+    "archDuration": 0,
+    "bridgeScore": 0,
+    "cannonCooldown": 0,
+    "vibRunning": false,
+    "events": [
+      {
+        "id": 1,
+        "t": 0,
+        "realT": 3.177,
+        "level": "info",
+        "text": "已装料：麸皮（细粉） / 60° 锥 / 出口 300mm / 200,000 颗粒"
+      }
+    ],
+    "rateHistory": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "samples": [
+    {
+      "t": 4.8,
+      "phase": "discharging",
+      "regime": "mass",
+      "fps": 40,
+      "rate": 5332,
+      "exited": 3155,
+      "mfi": 1,
+      "bridge": 0,
+      "archDur": 0
+    },
+    {
+      "t": 5.5,
+      "phase": "discharging",
+      "regime": "mass",
+      "fps": 34,
+      "rate": 13146,
+      "exited": 13179,
+      "mfi": 1,
+      "bridge": 0,
+      "archDur": 0
+    },
+    {
+      "t": 6.2,
+      "phase": "discharging",
+      "regime": "transition",
+      "fps": 24,
+      "rate": 13666,
+      "exited": 23443,
+      "mfi": 0.61,
+      "bridge": 0,
+      "archDur": 0
+    },
+    {
+      "t": 6.2,
+      "phase": "discharging",
+      "regime": "transition",
+      "fps": 24,
+      "rate": 13666,
+      "exited": 23443,
+      "mfi": 0.61,
+      "bridge": 0,
+      "archDur": 0
+    },
+    {
+      "t": 6.2,
+      "phase": "discharging",
+      "regime": "transition",
+      "fps": 24,
+      "rate": 13666,
+      "exited": 23443,
+      "mfi": 0.61,
+      "bridge": 0,
+      "archDur": 0
+    },
+    {
+      "t": 7,
+      "phase": "discharging",
+      "regime": "transition",
+      "fps": 21,
+      "rate": 17067,
+      "exited": 36705,
+      "mfi": 0.57,
+      "bridge": 0,
+      "archDur": 0
+    },
+    {
+      "t": 7,
+      "phase": "discharging",
+      "regime": "transition",
+      "fps": 21,
+      "rate": 17067,
+      "exited": 36705,
+      "mfi": 0.57,
+      "bridge": 0,
+      "archDur": 0
+    },
+    {
+      "t": 7,
+      "phase": "discharging",
+      "regime": "transition",
+      "fps": 21,
+      "rate": 17067,
+      "exited": 36705,
+      "mfi": 0.57,
+      "bridge": 0,
+      "archDur": 0
+    }
+  ],
+  "sweep": [
+    {
+      "alpha": 42,
+      "avgRate": 9494,
+      "throughput": 6336.8,
+      "mfi": 0.559,
+      "stagnant": 0.003,
+      "arch": false,
+      "archTime": null,
+      "broken": false,
+      "breakTime": null,
+      "regime": "transition",
+      "drain90": 2.1,
+      "points": 7
+    },
+    {
+      "alpha": 60,
+      "avgRate": 10067,
+      "throughput": 6719.3,
+      "mfi": 0.474,
+      "stagnant": 0,
+      "arch": false,
+      "archTime": null,
+      "broken": false,
+      "breakTime": null,
+      "regime": "transition",
+      "drain90": 1.8,
+      "points": 7
+    },
+    {
+      "alpha": 75,
+      "avgRate": 11004,
+      "throughput": 7344.7,
+      "mfi": 0.535,
+      "stagnant": 0,
+      "arch": false,
+      "archTime": null,
+      "broken": false,
+      "breakTime": null,
+      "regime": "transition",
+      "drain90": 1.8,
+      "points": 6
+    }
+  ],
+  "appData": {
+    "materials": [
+      "玉米（籽粒）",
+      "配合饲料颗粒",
+      "豆粕（片状）",
+      "麸皮（细粉）",
+      "鱼粉（细粉）"
+    ],
+    "schemes": [
+      "方案A · 浅锥 45°（现状）",
+      "方案B · 标准锥 60°",
+      "方案C · 陡锥 75°",
+      "方案D · 70° 锥 + PE 衬板"
+    ],
+    "materialId": "mat-bran",
+    "count": 200000
+  },
+  "consoleErrors": [],
+  "pageErrors": []
+}
